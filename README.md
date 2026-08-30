@@ -1,3 +1,5 @@
+
+
 # TickTick MCP Server
 README: [English](README_EN.md) | [中文](README.md)
 > 这篇文档由Claude翻译，部分翻译可能存在错误。
@@ -15,6 +17,7 @@ README: [English](README_EN.md) | [中文](README.md)
 ## 📋 安装配置
 
 ### 1. 环境搭建
+需要 Python 3.12 或更高版本。
 ```bash
 git clone https://github.com/Xrondev/mcp-dida365
 cd mcp-dida365
